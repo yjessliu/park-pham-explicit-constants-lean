@@ -7,6 +7,9 @@ Proposition 4 (= Park–Pham, JAMS 2024, Lemma 2.1), a published lemma, stated e
 `BellProp4` in a finite probability model. The numerical core and the case ℓ = 1 need no
 hypothesis at all.
 
+The accompanying note (AI-generated): *Explicit small constants in the Park–Pham theorem with success
+probability 1 − ε*, aiXiv:2612.02573, https://aixiv.online/abs/2612.02573.
+
 ## The theorem
 
 Let H be a hypergraph on a finite set X whose edges have at most ℓ elements, and suppose H is not
