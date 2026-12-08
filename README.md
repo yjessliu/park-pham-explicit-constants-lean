@@ -207,6 +207,10 @@ added axioms. (`BellProp4` and `MasterInequality` are hypotheses of the theorems
 | `Binomial2.lean`, `Master.lean` | from N-subsets to X_p: binomial mixture, dummy points, limit; `BellProp4 → MasterInequality` |
 | `MainBell.lean` | all threshold bounds from `BellProp4` |
 
+## The paper
+
+The accompanying AI-generated note is in `paper/` (`park-pham-explicit-constants.pdf`, LaTeX source `park-pham-explicit-constants.tex`); it is the version posted as aiXiv:2612.02573 v3 (https://aixiv.online/abs/2612.02573).
+
 ## Use of generative AI
 
 The improved constants, the schedules and the master inequality were found by AI agents (Anthropic
