@@ -1,7 +1,7 @@
 {
  "title": "Explicit small constants in the Park–Pham theorem with success probability 1 − ε (note and Lean 4 formalization)",
  "upload_type": "software",
- "description": "<p><b>AI-generated.</b> The mathematics, the Lean 4 formalization and the note were produced by Claude (Anthropic) model instances run as agents; they were checked by independent AI referees and an AI audit of the formal statement, not by a human expert. The human submitter designed the research program, made judgement calls on scope and presentation, and decided what to post; they did not check the mathematics.</p><p>This archive contains the note (paper/, also posted as aiXiv:2612.02573, https://aixiv.online/abs/2612.02573) and the Lean 4 + Mathlib proof. See README.md for exactly what is formalized.</p>",
+ "description": "<p><b>Proved by Claude agents.</b> The mathematics, the Lean 4 formalization and the note were produced by Claude (Anthropic) agents in a human-designed research program; they were checked by independent AI referees and an AI audit of the formal statement, not by a human expert. The human submitter designed the research program, made judgement calls on scope and presentation, and decided what to post; they did not check the mathematics.</p><p>This archive contains the note (paper/, also posted as aiXiv:2612.02573, https://aixiv.online/abs/2612.02573) and the Lean 4 + Mathlib proof. See README.md for exactly what is formalized.</p>",
  "creators": [
   {
    "name": "Liu, Jessica",
@@ -16,7 +16,7 @@
  ],
  "license": "Apache-2.0",
  "keywords": [
-  "AI-generated mathematics",
+  "AI-proved mathematics",
   "Lean 4",
   "formalization"
  ],
