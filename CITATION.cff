@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "AI-generated formalization; please cite the repository."
+title: "Explicit constants in the Park–Pham theorem: Lean 4 formalization"
+authors:
+  - name: "Claude (Anthropic)"
+  - family-names: "Liu"
+    given-names: "Jessica"
+    affiliation: "CUNY Graduate Center"
+license: Apache-2.0
+repository-code: "https://github.com/yjessliu/park-pham-explicit-constants-lean"
